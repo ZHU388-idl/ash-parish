@@ -1,0 +1,378 @@
+{
+  "dead_tree_trunk_02": {
+    "name": "Dead Tree Trunk 02",
+    "authors": {
+      "Jenelle van Heerden": "Photography",
+      "Rico Cilliers": "processing"
+    },
+    "polycount": 155864,
+    "dimensions_mm": [
+      4053.7197589874268,
+      1056.6102862358093,
+      1055.4723739624023
+    ],
+    "source": "https://polyhaven.com/a/dead_tree_trunk_02",
+    "license": "CC0 1.0",
+    "download_resolution": "2K glTF",
+    "downloaded_bytes": 13351323,
+    "model_file": "dead_tree_trunk_02_2k.gltf",
+    "files_hash": "0f6fb24c57fc368a36a02efe96bd2e838320575b"
+  },
+  "rock_moss_set_01": {
+    "name": "Rock Moss Set 01",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "polycount": 63127,
+    "dimensions_mm": [
+      8004.603862762451,
+      6948.764801025391,
+      1768.319845199585
+    ],
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "license": "CC0 1.0",
+    "download_resolution": "2K glTF",
+    "downloaded_bytes": 3260566,
+    "model_file": "rock_moss_set_01_2k.gltf",
+    "files_hash": "3d61828e10ef81512a639c8064c9a51a75165b5a"
+  },
+  "barrel_03": {
+    "name": "Barrel 03",
+    "authors": {
+      "Serhii Khromov": "All"
+    },
+    "polycount": 1473,
+    "dimensions_mm": [
+      633.943498134613,
+      638.5995149612427,
+      930.4736243899824
+    ],
+    "source": "https://polyhaven.com/a/barrel_03",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 574136,
+    "model_file": "barrel_03_1k.gltf",
+    "md5": {
+      "textures/barrel_03_diff_1k.jpg": "6e77dc1af60c48787fd80dbbcf125040",
+      "barrel_03.bin": "6993587e3ef8e0603334e615ab292288",
+      "textures/barrel_03_nor_gl_1k.jpg": "fd181365eb7397d55773987d145f0420",
+      "textures/barrel_03_arm_1k.jpg": "3520338e30b4d257745db34848098688",
+      "barrel_03_1k.gltf": "204eec2159a38a1dc4b826ef255f9468"
+    }
+  },
+  "old_military_crate": {
+    "name": "Old Military Crate",
+    "authors": {
+      "Jack Mava": "All"
+    },
+    "polycount": 10476,
+    "dimensions_mm": [
+      1815.3856992721558,
+      979.0960550308228,
+      300.932839512825
+    ],
+    "source": "https://polyhaven.com/a/old_military_crate",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 2495423,
+    "model_file": "old_military_crate_1k.gltf",
+    "md5": {
+      "textures/old_military_crate_nor_gl_1k.jpg": "4403c6773bcc7c0182fac32e750c7231",
+      "textures/old_military_crate_diff_1k.jpg": "a679925cb14dbb3ffc39a5d152d23114",
+      "textures/old_military_crate_arm_1k.jpg": "5e877bd1644fe490e9450794aadc3dd7",
+      "old_military_crate.bin": "4aa204ebcc401c38206677a808aebea6",
+      "old_military_crate_1k.gltf": "4c83b9887a0db6ecd5af18293012c3f0"
+    }
+  },
+  "concrete_road_barrier": {
+    "name": "Concrete Road Barrier",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "polycount": 80776,
+    "dimensions_mm": [
+      1545.3570485115051,
+      640.9457623958588,
+      835.279269143939
+    ],
+    "source": "https://polyhaven.com/a/concrete_road_barrier",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 3750787,
+    "model_file": "concrete_road_barrier_1k.gltf",
+    "md5": {
+      "textures/concrete_road_barrier_nor_gl_1k.jpg": "5cc77a0a52de7f3e6c7405b5bfedfc6f",
+      "textures/concrete_road_barrier_arm_1k.jpg": "a289412cc7fe2c265f0975b31d8edda1",
+      "textures/concrete_road_barrier_diff_1k.jpg": "0fc11541996e1ddbdb1875dff35bc1c9",
+      "concrete_road_barrier.bin": "f256cb4d2bd9e5623b062502605dfcf2",
+      "concrete_road_barrier_1k.gltf": "6d6feaf068f434e8dc163a1a9d983f4a"
+    }
+  },
+  "old_tyre": {
+    "name": "Old Tyre",
+    "authors": {
+      "MP": "All"
+    },
+    "polycount": 2880,
+    "dimensions_mm": [
+      600.0000238418579,
+      164.99999910593033,
+      600.0000238418579
+    ],
+    "source": "https://polyhaven.com/a/old_tyre",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 2237203,
+    "model_file": "old_tyre_1k.gltf",
+    "md5": {
+      "textures/old_tyre_diff_1k.jpg": "f52b712b8373b1d1a7c46702613f76cb",
+      "textures/old_tyre_arm_1k.jpg": "c9256d0d7cac005512cba4744ab29ab4",
+      "old_tyre.bin": "e29bd9703ad64da8883d8389b0cfb797",
+      "textures/old_tyre_nor_gl_1k.jpg": "e5eb6dd2cf7a8e80813bbc1bc21a6d3d",
+      "old_tyre_1k.gltf": "e29d7aee130a850f2224ac0dd103617b"
+    }
+  },
+  "metal_jerrycan": {
+    "name": "Metal Jerrycan",
+    "authors": {
+      "Sean Buckley": "All"
+    },
+    "polycount": 20022,
+    "dimensions_mm": [
+      350.3298610448837,
+      171.74389213323593,
+      455.1599698197606
+    ],
+    "source": "https://polyhaven.com/a/metal_jerrycan",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 3034558,
+    "model_file": "metal_jerrycan_1k.gltf",
+    "md5": {
+      "textures/metal_jerrycan_nor_gl_1k.jpg": "659b660e67aafc748364fa9d8a23059e",
+      "textures/metal_jerrycan_diff_1k.jpg": "d265ad6d7ae3583dbd1212743092ecc7",
+      "textures/metal_jerrycan_arm_1k.jpg": "b1aa1ec8f9944e784b64ef64e3b0f7f1",
+      "metal_jerrycan.bin": "10b2255555debf5e8e0effb5735b2a39",
+      "metal_jerrycan_1k.gltf": "bd328cec77ebf1c6889abba620abc4b6"
+    }
+  },
+  "dry_branches_medium_01": {
+    "name": "Dry Branches Medium 01",
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "polycount": 16803,
+    "dimensions_mm": [
+      1059.486210346222,
+      1299.152910709381,
+      340.9853130578995
+    ],
+    "source": "https://polyhaven.com/a/dry_branches_medium_01",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 3251642,
+    "model_file": "dry_branches_medium_01_1k.gltf",
+    "md5": {
+      "textures/dry_branches_medium_01_arm_1k.jpg": "a0c5fface8ffdf81a806fcd5cf05788f",
+      "textures/dry_branches_medium_01_diff_1k.jpg": "2b01d9d1613c88496250f64828566f7c",
+      "textures/dry_branches_medium_01_nor_gl_1k.jpg": "d374fbbd8c4829310104cce0de7cd826",
+      "dry_branches_medium_01.bin": "10de852c8bf38e3f3ca5fb1d6c8de9d0",
+      "dry_branches_medium_01_1k.gltf": "bd6d60dff97c59a80d770f94f23b566b"
+    }
+  },
+  "wooden_ladder": {
+    "name": "Wooden Ladder",
+    "authors": {
+      "Miroslav Turura": "All"
+    },
+    "polycount": 8492,
+    "dimensions_mm": [
+      959.1718018054962,
+      500.0000149011612,
+      1334.923267364502
+    ],
+    "source": "https://polyhaven.com/a/wooden_ladder",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 2593249,
+    "model_file": "wooden_ladder_1k.gltf",
+    "md5": {
+      "textures/wooden_ladder_nor_gl_1k.jpg": "42c32b4f30e33c4c1e815cbb50bfc5d1",
+      "textures/wooden_ladder_diff_1k.jpg": "b028aa74e7fe0880625a57bf05f9d604",
+      "textures/wooden_ladder_arm_1k.jpg": "dd4edfea207edfc0c46bad8951171468",
+      "wooden_ladder.bin": "058aa183bf6ea324a181d003dabe84c9",
+      "wooden_ladder_1k.gltf": "d50e132958f033f0600b286aafb72a8e"
+    }
+  },
+  "barrel_stove": {
+    "name": "Barrel Stove",
+    "authors": {
+      "MP": "All"
+    },
+    "polycount": 11404,
+    "dimensions_mm": [
+      599.3210971355438,
+      598.1101393699646,
+      855.6039333343506
+    ],
+    "source": "https://polyhaven.com/a/barrel_stove",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 2146911,
+    "model_file": "barrel_stove_1k.gltf",
+    "md5": {
+      "textures/barrel_stove_diff_1k.jpg": "3f20af89cf63352537c3c875dbc61f1e",
+      "textures/barrel_stove_nor_gl_1k.jpg": "500cf0890066f4223d324131d5672d1c",
+      "textures/barrel_stove_arm_1k.jpg": "17ee54647d1f2e9b4e43fe700c17fad0",
+      "barrel_stove.bin": "6f152ba1f02c40efc326247416d18a51",
+      "barrel_stove_1k.gltf": "a8d7092ddb16690f467e282e5615645f"
+    }
+  },
+  "rusted_wheel_rim_01": {
+    "name": "Rusted Wheel Rim 01",
+    "authors": {
+      "John Hutcheson": "All"
+    },
+    "polycount": 16440,
+    "dimensions_mm": [
+      402.85147726535797,
+      154.13154661655426,
+      395.4814374446869
+    ],
+    "source": "https://polyhaven.com/a/rusted_wheel_rim_01",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 2597489,
+    "model_file": "rusted_wheel_rim_01_1k.gltf",
+    "md5": {
+      "textures/rusted_wheel_rim_01_arm_1k.jpg": "bb7c0076656eaa5d357ca753d4048c3a",
+      "rusted_wheel_rim_01.bin": "57c16c9c67031ec1b10e24a2f8ceebc1",
+      "textures/rusted_wheel_rim_01_nor_gl_1k.jpg": "a9c25d4ee4e79e2c968519dc3d417315",
+      "textures/rusted_wheel_rim_01_diff_1k.jpg": "07ed02f15027a1d937f257ea638ebc1f",
+      "rusted_wheel_rim_01_1k.gltf": "13e65525a3bc47d86dd004882a05ed38"
+    }
+  },
+  "tree_stump_01": {
+    "name": "Tree Stump 01",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "polycount": 41046,
+    "dimensions_mm": [
+      1425.5504608154297,
+      1590.3143286705017,
+      572.6675391197205
+    ],
+    "source": "https://polyhaven.com/a/tree_stump_01",
+    "license": "CC0 1.0",
+    "download_resolution": "2k glTF",
+    "downloaded_bytes": 11375163,
+    "model_file": "tree_stump_01_2k.gltf",
+    "md5": {
+      "tree_stump_01.bin": "acb292727949126b92e58217fd50fca9",
+      "textures/tree_stump_01_nor_gl_2k.jpg": "78c30fd8b3b070596e92e7969c78eaa7",
+      "textures/tree_stump_01_diff_2k.jpg": "5e061f6985b34f3c36824e63473ed1c9",
+      "textures/tree_stump_01_arm_2k.jpg": "07f544eae11d9a255bef25e82510a91f",
+      "tree_stump_01_2k.gltf": "5af8eb57d53722ad13a5b06f8910563e"
+    }
+  },
+  "tree_stump_02": {
+    "name": "Tree Stump 02",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "polycount": 62345,
+    "dimensions_mm": [
+      1521.6976404190063,
+      1392.5331234931946,
+      522.0921486616135
+    ],
+    "source": "https://polyhaven.com/a/tree_stump_02",
+    "license": "CC0 1.0",
+    "download_resolution": "2k glTF",
+    "downloaded_bytes": 13029280,
+    "model_file": "tree_stump_02_2k.gltf",
+    "md5": {
+      "textures/tree_stump_02_diff_2k.jpg": "278b1dadd4a5dd61142e09f7c9139dd2",
+      "textures/tree_stump_02_arm_2k.jpg": "23acef106fdfcca65082578e632ceaeb",
+      "tree_stump_02.bin": "87f18fe07707d421da70fa2f69b12366",
+      "textures/tree_stump_02_nor_gl_2k.jpg": "6007d71cbbb30c4804766afe41150a9c",
+      "tree_stump_02_2k.gltf": "353762f8e1f2f04da8bb9051fbccf46f"
+    }
+  },
+  "pine_roots": {
+    "name": "Pine Roots",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "polycount": 162693,
+    "dimensions_mm": [
+      1772.075891494751,
+      1893.0891752243042,
+      154.80004251003265
+    ],
+    "source": "https://polyhaven.com/a/pine_roots",
+    "license": "CC0 1.0",
+    "download_resolution": "2k glTF",
+    "downloaded_bytes": 26720681,
+    "model_file": "pine_roots_2k.gltf",
+    "md5": {
+      "textures/pine_roots_b_arm_2k.jpg": "18ce29a75cb83825f403fe0d25ed58e5",
+      "textures/pine_roots_b_nor_gl_2k.jpg": "1f44897be53be2c1b493d477db6eb55b",
+      "pine_roots.bin": "55ca478cc9135baa10be976931ee57a7",
+      "textures/pine_roots_a_diff_2k.jpg": "83873e50eb9e2259a11c8301767c3e78",
+      "textures/pine_roots_a_nor_gl_2k.jpg": "6e305cdaa55bd180fb0d0f0077957bb0",
+      "textures/pine_roots_a_arm_2k.jpg": "3ece65dc9f02287832fab66b0b628c53",
+      "textures/pine_roots_b_diff_2k.jpg": "2f7c187bed5d0547bcc7bb6caee1f386",
+      "pine_roots_2k.gltf": "1e01e390309f32319d4f0fc4be4be93b"
+    }
+  },
+  "rock_moss_set_02": {
+    "name": "Rock Moss Set 02",
+    "authors": {
+      "Kless Gyzen": "All"
+    },
+    "polycount": 57647,
+    "dimensions_mm": [
+      8278.153419494629,
+      3410.416603088379,
+      1368.368238210678
+    ],
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 1942240,
+    "model_file": "rock_moss_set_02_1k.gltf",
+    "md5": {
+      "textures/rock_moss_set_02_nor_gl_1k.jpg": "936601de53528f15a12d16a7e187a4f1",
+      "textures/rock_moss_set_02_diff_1k.jpg": "50a31622ba7d6f3b8157035ce375de4d",
+      "textures/rock_moss_set_02_rough_1k.jpg": "5de4c0669f19304230fa550a8f3ac0f4",
+      "rock_moss_set_02.bin": "a63878339f14feceab7347cc28110eaa",
+      "rock_moss_set_02_1k.gltf": "257569e8c064d0cf198ff866446a5f96"
+    }
+  },
+  "dead_tree_trunk": {
+    "name": "Dead Tree Trunk",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "polycount": 101802,
+    "dimensions_mm": [
+      3051.015019416809,
+      277.52751111984253,
+      290.43155536055565
+    ],
+    "source": "https://polyhaven.com/a/dead_tree_trunk",
+    "license": "CC0 1.0",
+    "download_resolution": "1k glTF",
+    "downloaded_bytes": 4787539,
+    "model_file": "dead_tree_trunk_1k.gltf",
+    "md5": {
+      "textures/dead_tree_trunk_arm_1k.jpg": "548a72849ce709a9f38fa06776732a07",
+      "textures/dead_tree_trunk_nor_gl_1k.jpg": "28992c1123371ae1899e49360953c846",
+      "textures/dead_tree_trunk_diff_1k.jpg": "fe92c64532d4684d3239f6edc7733192",
+      "dead_tree_trunk.bin": "2a2b05e67a5c51fba5fc7591a7857957",
+      "dead_tree_trunk_1k.gltf": "7bbf9fc9fdf61b50ed0495a29c03ecab"
+    }
+  }
+}
