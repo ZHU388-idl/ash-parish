@@ -1,0 +1,11 @@
+灰潮镇  /  ASH PARISH    v0.9.0
+
+把整个压缩包解压到可写文件夹，双击「启动灰潮镇.bat」。首次启动会在本地准备素材，请等进度完成。无需联网和另装引擎。
+
+点击画面后用鼠标环视，WASD 行走，Shift 奔跑，Ctrl 蹲伏，空格跳跃。方向键也能转头。
+Tab 查看带朝向的地图，Esc 释放或重新捕获鼠标。F 手电，M 静音。
+
+从南侧旧路沿橙线到圣堂，绕东墙走向旧站。登上木坡，沿铁轨前进，断口前最后一组完整桁架左侧有检修口。沿青色路线下坡，在河心阀台向左转，再右转过河。进泵房后从西门出去，沿岸走到系船台可以回望圣堂。原路可返回南岸。
+
+工程与拍摄资料  https://github.com/ZHU388-idl/ash-parish
+Godot Engine 4.5.1 及第三方声明见 docs/GODOT-LICENSE.txt。扫描模型作者和来源见 world/models/polyhaven/manifest.json。材质记录见 assets.json。

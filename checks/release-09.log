@@ -1,0 +1,17 @@
+VALID: 872 batches, 4,452,669 vertices, 4,311,405 visible triangles, 275,609 collision triangles
+PASS | 30 fused near trees, no open edges or winding imbalance on wood layers
+PASS | 177 scanned placements, 16 model sets, 13 spatial emitters
+PASS | 5233 packed geometry records checked byte for byte
+PASS | controls-compact 34 input and recovery checks
+PASS | controls 34 input and recovery checks
+PASS | main 30 grounded checkpoints and PNGs | 250.4 m planned horizontal path
+PASS | granary 23 grounded checkpoints and PNGs | 182.6 m planned horizontal path
+PASS | block 28 grounded checkpoints and PNGs | 133.8 m planned horizontal path
+PASS | orchard 21 grounded checkpoints and PNGs | 72.2 m planned horizontal path
+PASS | crossing 62 grounded checkpoints and PNGs | 383.2 m planned horizontal path
+PASS | survey 51 survey images
+PASS | grove 23 survey images
+PASS | clean extraction, headless import and 62 checkpoints in portable build
+PASS | original film unchanged
+PASS | North Bank film matches decoded and sampled master
+PASS | 5 walking routes, 164 checkpoints including shared sections

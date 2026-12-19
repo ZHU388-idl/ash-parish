@@ -1,0 +1,97 @@
+{
+  "totals": {
+    "buffers": 16,
+    "model textures": 51,
+    "verified files": 73,
+    "sets with per-file verification": 14,
+    "sets with structure+size only": 2,
+    "world images": 142,
+    "audio clips": 15,
+    "footsteps": 9,
+    "spatial emitters": 13,
+    "scene placements": 177,
+    "model sets": 16
+  },
+  "models": {
+    "barrel_03": {
+      "placed": 13,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "barrel_stove": {
+      "placed": 1,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "concrete_road_barrier": {
+      "placed": 11,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "dead_tree_trunk": {
+      "placed": 2,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "dead_tree_trunk_02": {
+      "placed": 4,
+      "referenced": 5,
+      "check": "glTF references, bytes, image decode only"
+    },
+    "dry_branches_medium_01": {
+      "placed": 22,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "metal_jerrycan": {
+      "placed": 8,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "old_military_crate": {
+      "placed": 7,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "old_tyre": {
+      "placed": 6,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "pine_roots": {
+      "placed": 7,
+      "referenced": 8,
+      "check": "per-file MD5"
+    },
+    "rock_moss_set_01": {
+      "placed": 19,
+      "referenced": 5,
+      "check": "glTF references, bytes, image decode only"
+    },
+    "rock_moss_set_02": {
+      "placed": 64,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "rusted_wheel_rim_01": {
+      "placed": 1,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "tree_stump_01": {
+      "placed": 5,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "tree_stump_02": {
+      "placed": 6,
+      "referenced": 5,
+      "check": "per-file MD5"
+    },
+    "wooden_ladder": {
+      "placed": 1,
+      "referenced": 5,
+      "check": "per-file MD5"
+    }
+  }
+}
