@@ -12,6 +12,8 @@
 
 在 [Releases](https://github.com/ZHU388-idl/ash-parish/releases/tag/v0.9.0) 下载 **Ash-Parish-v09-Windows-x64.zip**，完整解压到可写文件夹，双击 **启动灰潮镇.bat**。首次启动会自动准备素材。等待进度条结束，点击场景即可环顾。
 
+**macOS** 用户请按[源码运行说明](#macos)准备原生引擎和场景数据，无需运行 Windows 程序。
+
 | 操作 | 按键 |
 |---|---|
 | 行走、环顾 | WASD、鼠标，方向键也能转头 |
@@ -59,6 +61,23 @@ py -3.12 -m venv .venv
 ```
 
 `--fast` 跳过遮蔽烘焙，仅用于预览。正式构建生成 872 个批次、4,452,669 个顶点、4,311,405 个可见三角形和 275,609 个碰撞三角形。工程采用以米为单位的东、北、高坐标。北岸编辑入口为 [waterworks.py](studio/waterworks.py)，路线见 [routes.json](world/routes.json)。[场景规则](docs/SCENE_BIBLE.md)　·　[历次修整](docs/ITERATION_LOG.md)
+
+### macOS
+
+在 Apple M3 上使用 Godot 4.5.1（Metal）验证。克隆本仓库后，在仓库根目录完成以下步骤。只玩游戏不需要 Python。
+
+1. 解压 [Godot 4.5.1 macOS Universal](https://github.com/godotengine/godot/releases/download/4.5.1-stable/Godot_v4.5.1-stable_macos.universal.zip)，将 `Godot.app` 放到 `tools/Godot.app`（如无 `tools` 目录请新建）。
+2. 从 [v0.9.0 发行包](https://github.com/ZHU388-idl/ash-parish/releases/download/v0.9.0/Ash-Parish-v09-Windows-x64.zip) 中仅取出 `Ash-Parish/world/geometry/parish.bin`，放到 `world/geometry/parish.bin`。
+3. 双击 **启动灰潮镇.command**，或在终端运行 `./启动灰潮镇.command`。首次启动会导入素材，日志位于 `cache/import-macos.log`。如需打开编辑器，运行 `./启动灰潮镇.command --editor`。
+
+**可选：开发工具。** `py.zsh` 在 `cache/macos/` 中将脚本使用的 Windows 字体路径映射到系统字体，不修改系统设置。以下命令校验已有的场景数据：
+
+```zsh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+./py.zsh studio/validate_binary.py
+./py.zsh studio/verify_wood.py
+```
 
 ## 素材与范围
 
